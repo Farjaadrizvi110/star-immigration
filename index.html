@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Star Immigration Advisors | Premium UK Visa Specialists</title>
+    <meta name="description" content="Elite UK immigration consultancy offering bespoke visa solutions for family, work, student and settlement applications with unparalleled success rates.">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ruby: {
+                            50: '#fef2f3',
+                            100: '#fde6e7',
+                            200: '#fbd0d5',
+                            300: '#f7a8b4',
+                            400: '#f27a8a',
+                            500: '#e63e54',
+                            600: '#d42a43',
+                            700: '#b21c36',
+                            800: '#951b33',
+                            900: '#7d1c2f',
+                            950: '#450c17',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    boxShadow: {
+                        'elegant': '0 10px 50px -12px rgba(230, 62, 84, 0.25)',
+                        'glow': '0 0 25px rgba(230, 62, 84, 0.3)',
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Base Styles */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            overflow-x: hidden;
+        }
+        
+        /* Glassmorphism Effects */
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        
+        .ruby-glass {
+            background: rgba(230, 62, 84, 0.04);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(230, 62, 84, 0.08);
+        }
+        
+        /* Fancy Gradient Borders */
+        .gradient-border {
+            position: relative;
+            border-radius: 0.75rem;
+        }
+        
+        .gradient-border::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 0.75rem;
+            padding: 2px;
+            background: linear-gradient(140deg, #e63e54, #f27a8a, #fbd0d5, rgba(255,255,255,0));
+            -webkit-mask: 
+                linear-gradient(#fff 0 0) content-box, 
+                linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+        
+        /* Decorative Elements */
+        .sparkle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            background-color: rgba(230, 62, 84, 0.8);
+            box-shadow: 0 0 10px 2px rgba(230, 62, 84, 0.4);
+            animation: sparkle-animation 4s infinite;
+        }
+        
+        @keyframes sparkle-animation {
+            0% { opacity: 0; }
+            50% { opacity: 1; }
+            100% { opacity: 0; }
+        }
+        
+        /* Curved Section Dividers */
+        .curve-top {
+            position: absolute;
+            top: -1px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+
+        .curve-bottom {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+        
+        /* Custom Animations */
+        .float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: rgba(230, 62, 84, 0.5);
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(230, 62, 84, 0.7);
+        }
+        
+        /* Mouse Cursor Effects */
+        .cursor-glow {
+            position: fixed;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: rgba(230, 62, 84, 0.3);
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            transition: transform 0.1s ease;
+        }
+        
+        /* Button Hover Animation */
+        .btn-hover {
+            position: relative;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        
+        .btn-hover:after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: -100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: all 0.5s ease;
+        }
+        
+        .btn-hover:hover:after {
+            left: 100%;
+        }
+        
+        /* Hero Decoration */
+        .hero-decoration {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            overflow: hidden;
+            z-index: 0;
+        }
+        
+        /* Testimonial Card Animation */
+        .testimonial-card {
+            transition: all 0.5s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 relative">
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow hidden md:block"></div>
+
+    <!-- Sparkle Elements -->
+    <div class="sparkle" style="top: 10%; left: 5%;"></div>
+    <div class="sparkle" style="top: 15%; left: 15%; animation-delay: 1s;"></div>
+    <div class="sparkle" style="top: 25%; left: 25%; animation-delay: 2s;"></div>
+    <div class="sparkle" style="top: 40%; right: 15%; animation-delay: 0.5s;"></div>
+    <div class="sparkle" style="top: 70%; left: 85%; animation-delay: 1.5s;"></div>
+    <div class="sparkle" style="top: 80%; left: 10%; animation-delay: 2.5s;"></div>
+    <div class="sparkle" style="top: 90%; right: 20%; animation-delay: 0.75s;"></div>
+
+    <!-- Header Section -->
+    <header class="sticky top-0 z-50 glass shadow-elegant">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="text-ruby-600 text-3xl transform rotate-12 transition-transform hover:rotate-0 duration-300">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl md:text-2xl font-serif font-bold text-ruby-800">Star Immigration<span class="ml-1 text-ruby-500">Advisors</span></h1>
+                        <p class="text-xs md:text-sm text-gray-500 tracking-wider uppercase">IAA Regulated Excellence</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-ruby-600 transition-colors font-medium tracking-wide">Services</a>
+                    <a href="#about" class="text-gray-700 hover:text-ruby-600 transition-colors font-medium tracking-wide">About</a>
+                    <a href="#process" class="text-gray-700 hover:text-ruby-600 transition-colors font-medium tracking-wide">Process</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-ruby-600 transition-colors font-medium tracking-wide">Success Stories</a>
+                    <a href="#faq" class="text-gray-700 hover:text-ruby-600 transition-colors font-medium tracking-wide">FAQ</a>
+                    <a href="#contact" class="py-2 px-6 bg-ruby-600 text-white rounded-full hover:bg-ruby-700 transition-all shadow-elegant btn-hover">
+                        Contact Us
+                    </a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button class="text-gray-700 hover:text-ruby-600 transition-colors">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-24 pb-32 bg-gradient-to-br from-white via-ruby-50 to-white">
+        <!-- Decorative Elements -->
+        <div class="hero-decoration">
+            <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none" class="absolute top-0 left-0 h-full w-full opacity-10">
+                <defs>
+                    <pattern id="hero-pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M-10,10 h60 M-10,30 h60" stroke="rgba(230, 62, 84, 0.3)" stroke-width="0.5" fill="none"/>
+                    </pattern>
+                </defs>
+                <rect x="0" y="0" width="100%" height="100%" fill="url(#hero-pattern)"/>
+            </svg>
+            
+            <!-- Circle Decorations -->
+            <div class="absolute top-1/4 left-10 w-64 h-64 bg-ruby-100 rounded-full opacity-30 blur-3xl"></div>
+            <div class="absolute bottom-1/4 right-10 w-80 h-80 bg-ruby-200 rounded-full opacity-40 blur-3xl"></div>
+        </div>
+    
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-16">
+                <div class="lg:w-1/2" data-aos="fade-right" data-aos-duration="1200">
+                    <div class="relative mb-6">
+                        <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">UK Visa Specialists</span>
+                        <div class="w-12 h-0.5 bg-ruby-600 absolute -bottom-2 left-0"></div>
+                    </div>
+                    <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight text-gray-900">
+                        Crafting Your <span class="text-ruby-700 relative">
+                            Immigration
+                            <svg class="absolute -bottom-1 left-0 w-full" height="6" viewBox="0 0 280 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 5C71 1.66667 141 1.66667 279 5" stroke="#e63e54" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </span> Success Story
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-600 mb-8 leading-relaxed">
+                        With over a decade of expertise, we transform complex immigration processes into seamless journeys. Bespoke solutions that maximize your success.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-6 mt-10">
+                        <a href="#contact" class="btn-hover py-4 px-8 bg-ruby-600 hover:bg-ruby-700 text-white font-medium rounded-full transition-all transform hover:scale-105 shadow-glow flex items-center justify-center group">
+                            <span>Free Consultation</span>
+                            <i class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#services" class="btn-hover py-4 px-8 bg-white text-ruby-700 border border-ruby-200 hover:border-ruby-300 font-medium rounded-full transition-all flex items-center justify-center shadow-sm group">
+                            <span>Explore Services</span>
+                            <i class="fas fa-chevron-down ml-3 group-hover:translate-y-1 transition-transform"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Trust Badges -->
+                    <div class="mt-12 flex flex-wrap items-center gap-6">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-ruby-100 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-check text-ruby-600"></i>
+                            </div>
+                            <p class="text-sm text-gray-700 font-medium">IAA Regulated</p>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-ruby-100 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-award text-ruby-600"></i>
+                            </div>
+                            <p class="text-sm text-gray-700 font-medium">10+ Years Experience</p>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-ruby-100 rounded-full flex items-center justify-center mr-3">
+                                <i class="fas fa-star text-ruby-600"></i>
+                            </div>
+                            <p class="text-sm text-gray-700 font-medium">98% Success Rate</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2 relative" data-aos="fade-left" data-aos-duration="1200">
+                    <!-- Main Image with Decorative Elements -->
+                    <div class="relative">
+                        <!-- Decorative Pattern -->
+                        <div class="absolute -top-8 -left-8 w-full h-full bg-pattern opacity-10 rounded-2xl"></div>
+                        
+                        <!-- Background Glow -->
+                        <div class="absolute -inset-4 bg-ruby-200 rounded-full blur-3xl opacity-30"></div>
+                        
+                        <!-- Floating Elements -->
+                        <div class="absolute -top-10 -left-10 float" style="animation-delay: 1s;" data-aos="fade-down-right" data-aos-delay="300">
+                            <div class="glass p-3 rounded-lg shadow-elegant border border-white/30">
+                                <img src="https://flagcdn.com/w80/gb.png" alt="UK Flag" class="h-6 w-auto">
+                            </div>
+                        </div>
+                        
+                        <div class="absolute -bottom-8 -right-8 float" style="animation-delay: 2s;" data-aos="fade-up-left" data-aos-delay="600">
+                            <div class="ruby-glass p-3 rounded-lg shadow-elegant flex items-center space-x-2">
+                                <div class="text-ruby-600">
+                                    <i class="fas fa-passport text-xl"></i>
+                                </div>
+                                <span class="text-sm font-medium text-gray-800">Visa Approved</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Main Image -->
+                        <div class="relative z-10 rounded-2xl overflow-hidden shadow-elegant p-1 bg-white">
+                            <img src="https://images.unsplash.com/photo-1523731407965-2430cd12f5e4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                                 alt="UK Immigration Success" 
+                                 class="rounded-2xl w-full object-cover h-[500px]">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Curved Bottom -->
+        <div class="curve-bottom">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" fill="white" opacity="1"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Showcase Section -->
+    <section id="services" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <div class="inline-block">
+                    <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Our Expertise</span>
+                    <div class="w-full h-0.5 bg-ruby-200 mt-1"></div>
+                </div>
+                <h2 class="font-serif text-4xl font-bold mt-6 mb-6 text-gray-900" data-aos="fade-up">
+                    Premium Immigration Services
+                </h2>
+                <p class="text-xl text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    Comprehensive immigration solutions tailored to your individual needs, delivered with precision and care.
+                </p>
+            </div>
+            
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                <!-- Family Visa Card -->
+                <div class="group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gradient-border bg-white p-8 rounded-xl h-full transition-all duration-500 transform group-hover:-translate-y-2 group-hover:shadow-elegant">
+                        <div class="w-20 h-20 bg-ruby-50 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500 group-hover:bg-ruby-100">
+                            <svg class="w-10 h-10 text-ruby-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-ruby-700 transition-colors">Family Visa</h3>
+                        <p class="text-gray-600 mb-6 group-hover:text-gray-700 transition-colors">
+                            Reunite with your loved ones in the UK with our expert guidance tailored to your unique family situation.
+                        </p>
+                        <a href="#contact" class="text-ruby-600 font-medium flex items-center group-hover:text-ruby-700 transition-colors">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 ml-2 transform transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- UK Settlement Card -->
+                <div class="group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gradient-border bg-white p-8 rounded-xl h-full transition-all duration-500 transform group-hover:-translate-y-2 group-hover:shadow-elegant">
+                        <div class="w-20 h-20 bg-ruby-50 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500 group-hover:bg-ruby-100">
+                            <svg class="w-10 h-10 text-ruby-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-ruby-700 transition-colors">UK Settlement</h3>
+                        <p class="text-gray-600 mb-6 group-hover:text-gray-700 transition-colors">
+                            Comprehensive assistance with indefinite leave to remain and permanent UK settlement applications.
+                        </p>
+                        <a href="#contact" class="text-ruby-600 font-medium flex items-center group-hover:text-ruby-700 transition-colors">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 ml-2 transform transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Work Visa Card -->
+                <div class="group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gradient-border bg-white p-8 rounded-xl h-full transition-all duration-500 transform group-hover:-translate-y-2 group-hover:shadow-elegant">
+                        <div class="w-20 h-20 bg-ruby-50 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500 group-hover:bg-ruby-100">
+                            <svg class="w-10 h-10 text-ruby-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-ruby-700 transition-colors">Work Visa</h3>
+                        <p class="text-gray-600 mb-6 group-hover:text-gray-700 transition-colors">
+                            Strategic assistance for professionals seeking UK employment opportunities and career advancement.
+                        </p>
+                        <a href="#contact" class="text-ruby-600 font-medium flex items-center group-hover:text-ruby-700 transition-colors">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 ml-2 transform transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Student Visa Card -->
+                <div class="group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gradient-border bg-white p-8 rounded-xl h-full transition-all duration-500 transform group-hover:-translate-y-2 group-hover:shadow-elegant">
+                        <div class="w-20 h-20 bg-ruby-50 rounded-2xl flex items-center justify-center mb-6 transition-all duration-500 group-hover:bg-ruby-100">
+                            <svg class="w-10 h-10 text-ruby-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 14l9-5-9-5-9 5 9 5z"></path>
+                                <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900 group-hover:text-ruby-700 transition-colors">Student Visa</h3>
+                        <p class="text-gray-600 mb-6 group-hover:text-gray-700 transition-colors">
+                            Specialized support for student visas and short-term study visas for international students.
+                        </p>
+                        <a href="#contact" class="text-ruby-600 font-medium flex items-center group-hover:text-ruby-700 transition-colors">
+                            <span>Learn More</span>
+                            <svg class="w-4 h-4 ml-2 transform transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Additional Services Section -->
+            <div class="mt-20 bg-gradient-to-r from-ruby-50 via-white to-ruby-50 p-10 rounded-3xl shadow-sm" data-aos="fade-up" data-aos-delay="500">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div class="md:w-3/5">
+                        <h3 class="font-serif text-2xl font-bold mb-4 text-gray-900">Additional Immigration Solutions</h3>
+                        <p class="text-gray-600 mb-6">
+                            Beyond our core services, we provide specialized assistance for complex cases including appeals, citizenship applications, and business immigration.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="flex items-start">
+                                <div class="text-ruby-600 mr-3 mt-1">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="text-gray-700">Visa Extensions & Renewals</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-ruby-600 mr-3 mt-1">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="text-gray-700">Citizenship Applications</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-ruby-600 mr-3 mt-1">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="text-gray-700">Appeal Representation</p>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-ruby-600 mr-3 mt-1">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <p class="text-gray-700">Business Immigration</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-2/5 flex justify-center">
+                        <a href="#contact" class="btn-hover py-4 px-8 bg-ruby-600 hover:bg-ruby-700 text-white font-medium rounded-full transition-all transform hover:scale-105 shadow-glow flex items-center justify-center group">
+                            <span>Discover All Services</span>
+                            <i class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Stats Section -->
+    <section class="py-20 bg-gradient-to-br from-ruby-900 to-ruby-800 text-white relative overflow-hidden">
+        <!-- Background Decoration -->
+        <div class="absolute inset-0 opacity-10">
+            <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="stats-pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M-10,10 h60 M-10,30 h60" stroke="white" stroke-width="0.5" fill="none"/>
+                    </pattern>
+                </defs>
+                <rect x="0" y="0" width="100%" height="100%" fill="url(#stats-pattern)"/>
+            </svg>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-serif text-4xl font-bold mb-6" data-aos="fade-up">Our Impact in Numbers</h2>
+                <p class="text-xl opacity-80" data-aos="fade-up" data-aos-delay="100">
+                    A decade of excellence in UK immigration services has led to thousands of successful applications.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="glass bg-white/5 p-8 rounded-xl border border-white/10 text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-5xl font-serif font-bold text-ruby-200 mb-2">3,500+</div>
+                    <p class="text-lg opacity-90 mb-2">Successful Applications</p>
+                    <p class="text-sm opacity-70">Across all visa categories</p>
+                </div>
+                
+                <div class="glass bg-white/5 p-8 rounded-xl border border-white/10 text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-5xl font-serif font-bold text-ruby-200 mb-2">98%</div>
+                    <p class="text-lg opacity-90 mb-2">Success Rate</p>
+                    <p class="text-sm opacity-70">First-time application approvals</p>
+                </div>
+                
+                <div class="glass bg-white/5 p-8 rounded-xl border border-white/10 text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-5xl font-serif font-bold text-ruby-200 mb-2">10+</div>
+                    <p class="text-lg opacity-90 mb-2">Years of Expertise</p>
+                    <p class="text-sm opacity-70">Dedicated to immigration law</p>
+                </div>
+                
+                <div class="glass bg-white/5 p-8 rounded-xl border border-white/10 text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-5xl font-serif font-bold text-ruby-200 mb-2">40+</div>
+                    <p class="text-lg opacity-90 mb-2">Countries Served</p>
+                    <p class="text-sm opacity-70">Global clients assisted</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 relative" data-aos="fade-right" data-aos-duration="1000">
+                    <!-- Decorative Elements -->
+                    <div class="absolute -inset-4 bg-ruby-100 rounded-full blur-3xl opacity-30"></div>
+                    
+                    <!-- Image Container -->
+                    <div class="relative">
+                        <!-- Corner Decorations -->
+                        <div class="absolute -top-6 -left-6 w-24 h-24 border-2 border-ruby-200 rounded-lg opacity-70 z-0"></div>
+                        <div class="absolute -bottom-6 -right-6 w-24 h-24 border-2 border-ruby-200 rounded-lg opacity-70 z-0"></div>
+                        
+                        <!-- Main Image -->
+                        <div class="relative z-10 rounded-2xl overflow-hidden shadow-elegant">
+                            <img src="https://images.unsplash.com/photo-1577415124269-fc1140a69e91?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                                 alt="Star Immigration Advisors Office" 
+                                 class="w-full h-[600px] object-cover">
+                                 
+                            <!-- Overlaid Elements -->
+                            <div class="absolute bottom-6 right-6">
+                                <div class="glass p-6 rounded-lg shadow-elegant border border-white/30">
+                                    <div class="flex items-center space-x-3">
+                                        <div class="w-12 h-12 bg-ruby-600 rounded-full flex items-center justify-center">
+                                            <i class="fas fa-certificate text-white"></i>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-gray-900">IAA Regulated</h4>
+                                            <p class="text-sm text-gray-600">Official certification</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="relative mb-6">
+                        <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Our Story</span>
+                        <div class="w-12 h-0.5 bg-ruby-600 absolute -bottom-2 left-0"></div>
+                    </div>
+                    
+                    <h2 class="font-serif text-4xl font-bold mb-8 text-gray-900">About Star Immigration Advisors</h2>
+                    
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Founded with a vision to transform the immigration experience, Star Immigration Advisors has established itself as a premier UK immigration consultancy over the past decade.
+                    </p>
+                    
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Based in Blackburn but serving clients globally, our team brings together deep expertise in immigration law with a compassionate understanding of the human stories behind each application.
+                    </p>
+                    
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-ruby-50 rounded-lg flex items-center justify-center text-ruby-600 mr-4 mt-1">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-900">IAA Regulated Excellence</h3>
+                                <p class="text-gray-600">Our regulated status with the Immigration Advice Authority ensures adherence to the highest professional standards and ethical practices.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-ruby-50 rounded-lg flex items-center justify-center text-ruby-600 mr-4 mt-1">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-900">Decade of Expertise</h3>
+                                <p class="text-gray-600">With over 10 years in the field, we've successfully navigated the most complex immigration scenarios, developing unparalleled expertise.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-ruby-50 rounded-lg flex items-center justify-center text-ruby-600 mr-4 mt-1">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2 text-gray-900">Client-Centered Approach</h3>
+                                <p class="text-gray-600">Every client's journey is unique. We pride ourselves on creating bespoke immigration strategies that address your specific needs and circumstances.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#contact" class="btn-hover inline-flex items-center py-4 px-8 bg-ruby-600 hover:bg-ruby-700 text-white font-medium rounded-full transition-all transform hover:scale-105 shadow-glow group">
+                        <span>Schedule a Consultation</span>
+                        <i class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-24 bg-gradient-to-br from-gray-50 to-white relative">
+        <!-- Decorative Background -->
+        <div class="absolute inset-0">
+            <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none" class="opacity-5">
+                <defs>
+                    <pattern id="process-pattern" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+                        <circle cx="50" cy="50" r="1" fill="#e63e54"/>
+                    </pattern>
+                </defs>
+                <rect x="0" y="0" width="100%" height="100%" fill="url(#process-pattern)"/>
+            </svg>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <div class="inline-block">
+                    <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">How We Work</span>
+                    <div class="w-full h-0.5 bg-ruby-200 mt-1"></div>
+                </div>
+                <h2 class="font-serif text-4xl font-bold mt-6 mb-6 text-gray-900" data-aos="fade-up">
+                    Our Immigration Process
+                </h2>
+                <p class="text-xl text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    A streamlined approach designed to make your immigration journey smooth and successful.
+                </p>
+            </div>
+            
+            <div class="relative">
+                <!-- Connecting Line -->
+                <div class="absolute left-1/2 top-0 bottom-0 w-0.5 bg-ruby-100 hidden md:block"></div>
+                
+                <!-- Step 1 -->
+                <div class="flex flex-col md:flex-row items-center mb-16" data-aos="fade-up" data-aos-delay="100">
+                    <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 text-right">
+                        <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Step 1</span>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">Initial Consultation</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            We begin with a comprehensive assessment of your circumstances and goals. This helps us understand your unique situation and identify the most suitable immigration pathway.
+                        </p>
+                    </div>
+                    <div class="w-16 h-16 bg-ruby-600 rounded-full flex items-center justify-center text-white text-2xl font-bold z-10 shadow-glow">
+                        1
+                    </div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <div class="gradient-border bg-white p-6 rounded-xl shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <div class="w-10 h-10 bg-ruby-50 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-comments text-ruby-600"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-900">What to expect:</h4>
+                            </div>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Thorough assessment of your immigration status</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Identification of suitable visa options</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Clear explanation of requirements and process</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="flex flex-col md:flex-row items-center mb-16" data-aos="fade-up" data-aos-delay="200">
+                    <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 text-right order-1 md:order-2">
+                        <div class="gradient-border bg-white p-6 rounded-xl shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <div class="w-10 h-10 bg-ruby-50 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-file-alt text-ruby-600"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-900">During this stage:</h4>
+                            </div>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Creation of a comprehensive document checklist</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Guidance on obtaining necessary evidence</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Regular progress updates and support</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="w-16 h-16 bg-ruby-600 rounded-full flex items-center justify-center text-white text-2xl font-bold z-10 shadow-glow order-2 md:order-1">
+                        2
+                    </div>
+                    <div class="md:w-1/2 md:pl-12 order-3">
+                        <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Step 2</span>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">Documentation Preparation</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            We guide you through gathering all necessary documents and evidence, ensuring everything meets the precise requirements of UK immigration authorities.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="flex flex-col md:flex-row items-center mb-16" data-aos="fade-up" data-aos-delay="300">
+                    <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 text-right">
+                        <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Step 3</span>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">Application Submission</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            We meticulously prepare and submit your application, ensuring all forms are completed accurately and supporting documentation is properly organized.
+                        </p>
+                    </div>
+                    <div class="w-16 h-16 bg-ruby-600 rounded-full flex items-center justify-center text-white text-2xl font-bold z-10 shadow-glow">
+                        3
+                    </div>
+                    <div class="md:w-1/2 md:pl-12">
+                        <div class="gradient-border bg-white p-6 rounded-xl shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <div class="w-10 h-10 bg-ruby-50 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-paper-plane text-ruby-600"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-900">We handle:</h4>
+                            </div>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Detailed review of all application materials</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Professional submission to relevant authorities</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Confirmation and tracking of your application</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="flex flex-col md:flex-row items-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="md:w-1/2 md:pr-12 mb-8 md:mb-0 text-right order-1 md:order-2">
+                        <div class="gradient-border bg-white p-6 rounded-xl shadow-sm">
+                            <div class="flex items-center mb-4">
+                                <div class="w-10 h-10 bg-ruby-50 rounded-full flex items-center justify-center mr-4">
+                                    <i class="fas fa-flag-checkered text-ruby-600"></i>
+                                </div>
+                                <h4 class="font-bold text-gray-900">Our commitment:</h4>
+                            </div>
+                            <ul class="space-y-2 text-gray-600">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Regular updates on application status</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Liaison with immigration authorities</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-ruby-600 mt-1 mr-2"></i>
+                                    <span>Celebration of your successful outcome!</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="w-16 h-16 bg-ruby-600 rounded-full flex items-center justify-center text-white text-2xl font-bold z-10 shadow-glow order-2 md:order-1">
+                        4
+                    </div>
+                    <div class="md:w-1/2 md:pl-12 order-3">
+                        <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Step 4</span>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-900">Monitoring & Completion</h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            We actively monitor your application's progress, address any queries from authorities, and keep you informed until your visa or residency is successfully granted.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CTA -->
+            <div class="text-center mt-20" data-aos="fade-up" data-aos-delay="500">
+                <a href="#contact" class="btn-hover inline-flex items-center py-4 px-10 bg-ruby-600 hover:bg-ruby-700 text-white font-medium rounded-full transition-all transform hover:scale-105 shadow-glow group">
+                    <span>Begin Your Journey Today</span>
+                    <i class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-white relative">
+        <!-- Background Decoration -->
+        <div class="absolute top-0 left-0 right-0 h-1/2 bg-gradient-to-b from-ruby-50 to-white"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <div class="inline-block">
+                    <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Success Stories</span>
+                    <div class="w-full h-0.5 bg-ruby-200 mt-1"></div>
+                </div>
+                <h2 class="font-serif text-4xl font-bold mt-6 mb-6 text-gray-900" data-aos="fade-up">
+                    Client Experiences
+                </h2>
+                <p class="text-xl text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    Hear from those who've successfully navigated their UK immigration journey with our guidance.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card gradient-border bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-ruby-600 text-3xl opacity-20">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 italic mb-8 leading-relaxed">
+                        "Star Immigration Advisors transformed what seemed like an overwhelming process into a clear path forward. Their expertise with family visas was evident from our first meeting, and their support never wavered. My wife and children are now happily settled in the UK with me."
+                    </p>
+                    
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" class="w-14 h-14 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Rahul Kumar</h4>
+                            <p class="text-sm text-ruby-600">Family Visa</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card gradient-border bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-ruby-600 text-3xl opacity-20">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 italic mb-8 leading-relaxed">
+                        "After 5 years in the UK, I was anxious about my settlement application. The team at Star Immigration guided me through every detail, ensuring my documentation was flawless. Their attention to detail and personalized approach made all the difference. I now have my indefinite leave to remain!"
+                    </p>
+                    
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client" class="w-14 h-14 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Sarah Williams</h4>
+                            <p class="text-sm text-ruby-600">UK Settlement</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card gradient-border bg-white p-8 rounded-xl shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="text-ruby-600 text-3xl opacity-20">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-600 italic mb-8 leading-relaxed">
+                        "As an international student, I was nervous about navigating the UK visa process. Star Immigration Advisors made it incredibly straightforward. Their knowledge of student visa requirements was exceptional, and they were always available to answer my questions. I'm now thriving at my university!"
+                    </p>
+                    
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Client" class="w-14 h-14 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Jin Chen</h4>
+                            <p class="text-sm text-ruby-600">Student Visa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Testimonial -->
+            <div class="mt-20 bg-ruby-50 p-12 rounded-3xl shadow-sm" data-aos="fade-up" data-aos-delay="400">
+                <div class="flex flex-col lg:flex-row items-center gap-10">
+                    <div class="lg:w-1/2">
+                        <div class="mb-6">
+                            <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Featured Success Story</span>
+                            <h3 class="text-2xl font-serif font-bold mt-2 text-gray-900">From Visa Denial to Success</h3>
+                        </div>
+                        
+                        <p class="text-gray-600 mb-6 leading-relaxed">
+                            "After having my work visa application rejected twice, I was losing hope. Star Immigration Advisors identified the issues with my previous applications and completely restructured my approach. Their strategic guidance and attention to detail resulted in my successful visa approval within 3 weeks."
+                        </p>
+                        
+                        <div class="flex items-center">
+                            <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Featured Client" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <h4 class="font-bold text-gray-900">Elena Rodriguez</h4>
+                                <p class="text-ruby-600">Work Visa | Healthcare Professional</p>
+                                <div class="text-yellow-400 mt-1">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:w-1/2">
+                        <div class="relative rounded-xl overflow-hidden shadow-elegant">
+                            <!-- This would be a video in a real implementation -->
+                            <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" 
+                                 alt="Video Testimonial" 
+                                 class="w-full h-80 object-cover">
+                            
+                            <!-- Play Button -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="w-20 h-20 bg-ruby-600 rounded-full flex items-center justify-center text-white shadow-glow cursor-pointer transform transition-transform hover:scale-105">
+                                    <i class="fas fa-play text-2xl"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-24 bg-gradient-to-br from-ruby-50 to-white relative">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <div class="inline-block">
+                    <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Common Questions</span>
+                    <div class="w-full h-0.5 bg-ruby-200 mt-1"></div>
+                </div>
+                <h2 class="font-serif text-4xl font-bold mt-6 mb-6 text-gray-900" data-aos="fade-up">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-xl text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    Find answers to the most common questions about UK immigration and our services.
+                </p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="space-y-6">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item gradient-border bg-white p-6 rounded-xl shadow-sm cursor-pointer" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-bold text-gray-900">How long does the UK visa application process take?</h3>
+                            <div class="text-ruby-600 transition-transform duration-300 transform rotate-0">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer mt-4 hidden">
+                            <p class="text-gray-600">
+                                Processing times vary depending on the type of visa and individual circumstances. Standard visitor visas typically take around 3 weeks, while work and family visas can take 8-12 weeks. Premium services can expedite processing to as little as 24 hours for certain visa types. During your consultation, we'll provide specific timelines based on your application type and current UKVI processing estimates.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item gradient-border bg-white p-6 rounded-xl shadow-sm cursor-pointer" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-bold text-gray-900">What documents do I need for a UK visa application?</h3>
+                            <div class="text-ruby-600 transition-transform duration-300 transform rotate-0">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer mt-4 hidden">
+                            <p class="text-gray-600">
+                                Required documents vary by visa type but typically include a valid passport, financial evidence, proof of accommodation, and visa-specific documents. Family visas require relationship evidence, work visas need employer sponsorship documentation, and student visas require confirmation of acceptance from a UK educational institution. We provide a comprehensive checklist tailored to your specific application during our initial consultation.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 3 -->
+                    <div class="faq-item gradient-border bg-white p-6 rounded-xl shadow-sm cursor-pointer" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-bold text-gray-900">Can you help with visa refusals or appeals?</h3>
+                            <div class="text-ruby-600 transition-transform duration-300 transform rotate-0">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer mt-4 hidden">
+                            <p class="text-gray-600">
+                                Yes, we specialize in handling visa refusals, appeals, and administrative reviews. Our team will analyze the refusal reasons and develop a strategic approach to address them in a new application or formal appeal. We have a particularly strong track record in overturning refusals by identifying the core issues and presenting robust evidence to counter the refusal grounds.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 4 -->
+                    <div class="faq-item gradient-border bg-white p-6 rounded-xl shadow-sm cursor-pointer" data-aos="fade-up" data-aos-delay="400">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-bold text-gray-900">What is the cost of your immigration services?</h3>
+                            <div class="text-ruby-600 transition-transform duration-300 transform rotate-0">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer mt-4 hidden">
+                            <p class="text-gray-600">
+                                Our fees vary depending on the complexity of your case and the type of service required. We offer transparent pricing with no hidden costs. For standard visa applications, fees typically range from £800 to £2,000, while complex cases or appeals may require more extensive work. We provide a detailed quote following your initial consultation, allowing you to make an informed decision.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ Item 5 -->
+                    <div class="faq-item gradient-border bg-white p-6 rounded-xl shadow-sm cursor-pointer" data-aos="fade-up" data-aos-delay="500">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-bold text-gray-900">Do I need to visit your office in Blackburn?</h3>
+                            <div class="text-ruby-600 transition-transform duration-300 transform rotate-0">
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer mt-4 hidden">
+                            <p class="text-gray-600">
+                                While in-person consultations are available at our Blackburn office, we offer comprehensive remote services via video conferencing, phone, and email. We can handle your entire application process remotely if preferred. Our secure digital systems allow for safe document sharing and virtual meetings, making our services accessible to clients worldwide.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 bg-ruby-800 text-white relative overflow-hidden">
+        <!-- Background Decoration -->
+        <div class="absolute inset-0 opacity-10">
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+                <defs>
+                    <pattern id="cta-pattern" patternUnits="userSpaceOnUse" width="80" height="80" patternTransform="rotate(45)">
+                        <rect width="100%" height="100%" fill="none"/>
+                        <path d="M-20,20 h120 M-20,60 h120" stroke="white" stroke-width="0.5"/>
+                        <path d="M20,-20 v120 M60,-20 v120" stroke="white" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect x="0" y="0" width="100%" height="100%" fill="url(#cta-pattern)"/>
+            </svg>
+        </div>
+        
+        <!-- Glowing Orbs -->
+        <div class="absolute top-10 left-10 w-64 h-64 bg-ruby-700 rounded-full opacity-30 blur-3xl"></div>
+        <div class="absolute bottom-10 right-10 w-80 h-80 bg-ruby-600 rounded-full opacity-20 blur-3xl"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-8" data-aos="fade-up">Ready to Begin Your UK Immigration Journey?</h2>
+                
+                <p class="text-xl opacity-90 mb-10 leading-relaxed" data-aos="fade-up" data-aos-delay="100">
+                    Contact us today for a personalized consultation and take the first step toward your successful UK visa application. Our expert team is ready to guide you through every stage of the process.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row justify-center gap-6 mb-16" data-aos="fade-up" data-aos-delay="200">
+                    <a href="#contact" class="btn-hover py-4 px-10 bg-white text-ruby-800 font-medium rounded-full transition-all transform hover:scale-105 shadow-lg flex items-center justify-center group">
+                        <span>Schedule Consultation</span>
+                        <i class="fas fa-arrow-right ml-3 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    
+                    <a href="tel:+441234567890" class="btn-hover py-4 px-10 bg-transparent border-2 border-white text-white font-medium rounded-full transition-all hover:bg-white/10 flex items-center justify-center">
+                        <i class="fas fa-phone-alt mr-3"></i>
+                        <span>Call Us Directly</span>
+                    </a>
+                </div>
+                
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-8" data-aos="fade-up" data-aos-delay="300">
+                    <div class="glass bg-white/5 p-6 rounded-xl border border-white/10">
+                        <div class="text-3xl font-bold mb-2">98%</div>
+                        <p class="opacity-80">Success Rate</p>
+                    </div>
+                    
+                    <div class="glass bg-white/5 p-6 rounded-xl border border-white/10">
+                        <div class="text-3xl font-bold mb-2">10+ Years</div>
+                        <p class="opacity-80">Experience</p>
+                    </div>
+                    
+                    <div class="glass bg-white/5 p-6 rounded-xl border border-white/10">
+                        <div class="text-3xl font-bold mb-2">24/7</div>
+                        <p class="opacity-80">Client Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-block">
+                    <span class="text-sm font-medium text-ruby-600 tracking-widest uppercase">Get In Touch</span>
+                    <div class="w-full h-0.5 bg-ruby-200 mt-1"></div>
+                </div>
+                <h2 class="font-serif text-4xl font-bold mt-6 mb-6 text-gray-900" data-aos="fade-up">
+                    Contact Our Immigration Experts
+                </h2>
+                <p class="text-xl text-gray-600" data-aos="fade-up" data-aos-delay="100">
+                    Reach out to discuss your immigration needs or schedule a personalized consultation.
+                </p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2" data-aos="fade-right">
+                    <form class="gradient-border bg-white p-8 rounded-xl shadow-elegant">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="block text-gray-700 mb-2 font-medium">Full Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-ruby-500 focus:border-transparent transition-all" placeholder="Your full name">
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-2 font-medium">Email Address</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-ruby-500 focus:border-transparent transition-all" placeholder="Your email address">
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="phone" class="block text-gray-700 mb-2 font-medium">Phone Number</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-ruby-500 focus:border-transparent transition-all" placeholder="Your phone number">
+                            </div>
+                            
+                            <div>
+                                <label for="service" class="block text-gray-700 mb-2 font-medium">Service Interested In</label>
+                                <select id="service" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-ruby-500 focus:border-transparent transition-all">
+                                    <option value="" selected disabled>Select a service</option>
+                                    <option value="family">Family Visa</option>
+                                    <option value="settlement">UK Settlement</option>
+                                    <option value="work">Work Visa</option>
+                                    <option value="student">Student Visa</option>
+                                    <option value="other">Other Immigration Services</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 mb-2 font-medium">Your Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-ruby-500 focus:border-transparent transition-all" placeholder="Tell us about your immigration needs"></textarea>
+                        </div>
+                        
+                        <div class="flex items-center mb-6">
+                            <input type="checkbox" id="consent" class="mr-2 h-5 w-5 text-ruby-600 rounded focus:ring-ruby-500">
+                            <label for="consent" class="text-gray-600 text-sm">I consent to Star Immigration Advisors processing my data to respond to my inquiry.</label>
+                        </div>
+                        
+                        <button type="submit" class="w-full py-4 px-6 bg-ruby-600 hover:bg-ruby-700 text-white font-medium rounded-lg transition-all transform hover:scale-[1.02] shadow-glow btn-hover">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <!-- Map and Contact Info -->
+                    <div class="h-96 rounded-xl overflow-hidden shadow-elegant mb-8">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2359.144535253614!2d-2.4883471999999998!3d53.7513094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487b9fd2679b2c67%3A0x8d6e42b619cd0243!2s47%20Preston%20New%20Rd%2C%20Blackburn%20BB2%206AE%2C%20UK!5e0!3m2!1sen!2s!4v1747838990805!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    
+                    <div class="gradient-border bg-white p-8 rounded-xl shadow-sm">
+                        <h3 class="text-2xl font-bold mb-6 text-gray-900">Contact Information</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-ruby-50 rounded-lg flex items-center justify-center text-ruby-600 mr-4">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Office Address</h4>
+                                    <p class="text-gray-600">123 Immigration House, King Street</p>
+                                    <p class="text-gray-600">Blackburn, Lancashire, BB1 1AA</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-ruby-50 rounded-lg flex items-center justify-center text-ruby-600 mr-4">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Phone</h4>
+                                    <p class="text-gray-600">+44 1234 567890</p>
+                                    <p class="text-gray-600">+44 7890 123456 (WhatsApp available)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-ruby-50 rounded-lg flex items-center justify-center text-ruby-600 mr-4">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Email</h4>
+                                    <p class="text-gray-600">info@starimmigrationadvisors.co.uk</p>
+                                    <p class="text-gray-600">enquiries@starimmigrationadvisors.co.uk</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-ruby-50 rounded-lg flex items-center justify-center text-ruby-600 mr-4">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-900 mb-1">Office Hours</h4>
+                                    <p class="text-gray-600">Monday - Friday: 9:00 AM - 5:30 PM</p>
+                                    <p class="text-gray-600">Saturday: 10:00 AM - 2:00 PM (By appointment)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="pt-6 border-t border-gray-200">
+                                <h4 class="font-bold text-gray-900 mb-4">Follow Us</h4>
+                                <div class="flex space-x-4">
+                                    <a href="#" class="w-10 h-10 bg-ruby-600 text-white rounded-full flex items-center justify-center hover:bg-ruby-700 transition-colors shadow-sm">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="w-10 h-10 bg-ruby-600 text-white rounded-full flex items-center justify-center hover:bg-ruby-700 transition-colors shadow-sm">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="w-10 h-10 bg-ruby-600 text-white rounded-full flex items-center justify-center hover:bg-ruby-700 transition-colors shadow-sm">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="#" class="w-10 h-10 bg-ruby-600 text-white rounded-full flex items-center justify-center hover:bg-ruby-700 transition-colors shadow-sm">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16 relative overflow-hidden">
+        <!-- Background Decoration -->
+        <div class="absolute inset-0 opacity-5">
+            <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="footer-pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M-10,10 h60 M-10,30 h60" stroke="white" stroke-width="0.5" fill="none"/>
+                    </pattern>
+                </defs>
+                <rect x="0" y="0" width="100%" height="100%" fill="url(#footer-pattern)"/>
+            </svg>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="text-ruby-500 text-3xl">
+                            <i class="fas fa-star rotate-12"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-serif font-bold">Star Immigration<span class="text-ruby-500"> Advisors</span></h3>
+                        </div>
+                    </div>
+                    <p class="opacity-70 mb-6 leading-relaxed">
+                        Premier UK immigration consultancy with over a decade of experience providing personalized immigration solutions with exceptional success rates.
+                    </p>
+                    <p class="text-sm opacity-70">
+                        Regulated by the Immigration Advice Authority (IAA)
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Home</a></li>
+                        <li><a href="#services" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Services</a></li>
+                        <li><a href="#about" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> About Us</a></li>
+                        <li><a href="#process" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Our Process</a></li>
+                        <li><a href="#testimonials" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Success Stories</a></li>
+                        <li><a href="#faq" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> FAQ</a></li>
+                        <li><a href="#contact" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Our Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Family Visa</a></li>
+                        <li><a href="#" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> UK Settlement</a></li>
+                        <li><a href="#" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Work Visa</a></li>
+                        <li><a href="#" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Student Visa</a></li>
+                        <li><a href="#" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Visa Extensions</a></li>
+                        <li><a href="#" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Immigration Appeals</a></li>
+                        <li><a href="#" class="opacity-70 hover:opacity-100 hover:text-ruby-400 transition-all flex items-center"><i class="fas fa-chevron-right text-xs mr-2"></i> Citizenship Applications</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Newsletter</h4>
+                    <p class="opacity-70 mb-4">
+                        Subscribe to receive updates on UK immigration policies and our services.
+                    </p>
+                    
+                    <form class="mb-6">
+                        <div class="flex">
+                            <input type="email" placeholder="Your email address" class="flex-grow px-4 py-2 rounded-l-lg focus:outline-none text-gray-800">
+                            <button type="submit" class="bg-ruby-600 hover:bg-ruby-700 px-4 py-2 rounded-r-lg transition-colors">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <h4 class="text-lg font-bold mb-4">Connect With Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-ruby-600 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-ruby-600 transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-ruby-600 transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-ruby-600 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 text-center">
+                <p class="opacity-70 text-sm">
+                    &copy; 2023 Star Immigration Advisors. All rights reserved. | <a href="#" class="hover:text-ruby-400 transition-colors">Privacy Policy</a> | <a href="#" class="hover:text-ruby-400 transition-colors">Terms of Service</a>
+                </p>
+                
+                <p class="opacity-50 text-xs mt-4">
+                    Star Immigration Advisors is regulated by the Immigration Advice Authority (IAA). Authorisation no: IAA-12345678
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top fixed bottom-8 right-8 w-12 h-12 bg-ruby-600 text-white rounded-full flex items-center justify-center shadow-glow opacity-0 invisible transition-all duration-300 hover:bg-ruby-700">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+        });
+        
+        // Cursor glow effect
+        document.addEventListener('DOMContentLoaded', function() {
+            const cursorGlow = document.querySelector('.cursor-glow');
+            
+            if (cursorGlow) {
+                document.addEventListener('mousemove', function(e) {
+                    cursorGlow.style.left = e.clientX + 'px';
+                    cursorGlow.style.top = e.clientY + 'px';
+                });
+            }
+            
+            // FAQ Toggle
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    const answer = item.querySelector('.faq-answer');
+                    const icon = item.querySelector('i');
+                    
+                    // Toggle icon rotation
+                    if (icon.classList.contains('fa-chevron-down')) {
+                        icon.classList.add('rotate-180');
+                    } else {
+                        icon.classList.remove('rotate-180');
+                    }
+                    
+                    // Toggle answer visibility
+                    answer.classList.toggle('hidden');
+                });
+            });
+            
+            // Back to top button
+            const backToTopButton = document.querySelector('.back-to-top');
+            
+            if (backToTopButton) {
+                window.addEventListener('scroll', () => {
+                    if (window.pageYOffset > 300) {
+                        backToTopButton.classList.remove('opacity-0', 'invisible');
+                        backToTopButton.classList.add('opacity-100', 'visible');
+                    } else {
+                        backToTopButton.classList.add('opacity-0', 'invisible');
+                        backToTopButton.classList.remove('opacity-100', 'visible');
+                    }
+                });
+                
+                backToTopButton.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
